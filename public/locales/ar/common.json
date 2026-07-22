@@ -1,0 +1,261 @@
+    {
+    "buttons": {
+        "more": "المزيد",
+        "details": "التفاصيل",
+        "close": "إغلاق",
+        "projects": "المشاريع"
+    },
+    "aboutMe": {
+        "title": "نبذة عني",
+        "description": "أحوّل الفضول إلى شيفرة. شغوفة باللغات والثقافات والتكنولوجيا، وأستمتع بابتكار تجارب رقمية سهلة الاستخدام تجمع بين الإبداع والتنظيم والتعلّم المستمر."
+    },
+    "technicalSkills": {
+        "title": "المهارات التقنية",
+        "frontEnd": {
+        "title": "الواجهة الأمامية",
+        "skills": [
+            {
+            "name": "HTML",
+            "url": "https://developer.mozilla.org/docs/Web/HTML"
+            },
+            {
+            "name": "CSS",
+            "url": "https://developer.mozilla.org/docs/Web/CSS"
+            },
+            {
+            "name": "Git/GitHub",
+            "url": "https://git-scm.com/doc"
+            },
+            {
+            "name": "Sass",
+            "url": "https://sass-lang.com/documentation/"
+            },
+            {
+            "name": "JavaScript",
+            "url": "https://developer.mozilla.org/docs/Web/JavaScript"
+            },
+            {
+            "name": "React.js",
+            "url": "https://react.dev/"
+            },
+            {
+            "name": "Tailwind CSS",
+            "url": "https://tailwindcss.com/docs"
+            },
+            {
+            "name": "Vite.js",
+            "url": "https://vitejs.dev/guide/"
+            },
+            {
+            "name": "VS Code",
+            "url": "https://code.visualstudio.com/docs"
+            },
+            {
+            "name": "Next.js",
+            "url": "https://nextjs.org/docs"
+            },
+            {
+            "name": "WordPress",
+            "url": "https://developer.wordpress.org/"
+            },
+            {
+            "name": "Azure",
+            "url": "https://learn.microsoft.com/azure/"
+            },
+            {
+            "name": "NextUI",
+            "url": "https://nextui.org/docs"
+            }
+        ]
+        },
+        "backEnd": {
+        "title": "الواجهة الخلفية",
+        "skills": [
+            {
+            "name": "PHP",
+            "url": "https://www.php.net/docs.php"
+            },
+            {
+            "name": "SQL",
+            "url": "https://www.w3schools.com/sql/"
+            },
+            {
+            "name": "MongoDB",
+            "url": "https://www.mongodb.com/docs/"
+            },
+            {
+            "name": "Node.js",
+            "url": "https://nodejs.org/en/docs/"
+            },
+            {
+            "name": "Docker",
+            "url": "https://docs.docker.com/"
+            }
+        ]
+        },
+        "currentlyLearning": {
+        "title": "أتعلّم حاليًا",
+        "skills": [
+            {
+            "name": "Vue.js",
+            "url": "https://vuejs.org/guide/introduction.html"
+            },
+            {
+            "name": "TypeScript",
+            "url": "https://www.typescriptlang.org/docs/"
+            },
+            {
+            "name": "Python",
+            "url": "https://docs.python.org/3/"
+            },
+            {
+            "name": ".NET",
+            "url": "https://dotnet.microsoft.com/en-us/learn/dotnet/hello-world-tutorial/intro"
+            },
+            {
+            "name": "C#",
+            "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+            }
+        ]
+        }
+    },
+    "languages": {
+        "title": "اللغات",
+        "proficient": {
+        "title": "كتابةً وتحدثًا",
+        "list": [
+            "العربية: اللغة الأم",
+            "الإيطالية: اللغة الأم",
+            "الفرنسية: C2",
+            "الإنجليزية: C2",
+            "الإسبانية: B2",
+            "الهولندية: A1"
+        ]
+        },
+        "currentlyLearning": {
+        "title": "أتعلّم حاليًا",
+        "list": [
+            "اليابانية",
+            "الكورية",
+            "التركية"
+        ]
+        }
+    },
+    "softSkills": {
+        "title": "المهارات الشخصية",
+        "list": [
+        "الإبداع",
+        "التواصل",
+        "الذكاء العاطفي",
+        "القدرة على التكيّف",
+        "حل المشكلات",
+        "حل النزاعات",
+        "سرعة التعلّم"
+        ]
+    },
+    "hobbies": {
+        "title": "الهوايات",
+        "list": [
+        "تعلّم لغات جديدة",
+        "مشاريع يدوية",
+        "السفر",
+        "التصوير",
+        "البرمجة",
+        "الرياضة: الكرة الطائرة واللياقة البدنية"
+        ]
+    },
+    "professionalTrainings": {
+        "title": "التدريب المهني",
+        "2024-2025": {
+        "role": "مطوّرة ويب مبتدئة",
+        "organization": "BeCode",
+        "description": "تطوير المهارات التقنية من خلال التعلّم النشط والبحث المستقل وإنجاز مشاريع تطبيقية."
+        }
+    },
+    "education": {
+    "title": "التعليم",
+    "2015-2017": {
+        "degree": "السنة الثانية من البكالوريوس في التسويق - ISFCE",
+        "details": [
+        "دراسة التواصل واستراتيجيات التسويق وسلوك المستهلك.",
+        "تطوير مهارات معالجة البيانات وأبحاث السوق والتحليل.",
+        "إنجاز مشاريع في مجال الأعمال والتسويق."
+        ]
+    },
+    "2014-2015": {
+        "degree": "دراسة الترجمة والترجمة الفورية بين العربية والإنجليزية - ISTI",
+        "details": [
+        "تعزيز المهارات اللغوية الكتابية والشفوية.",
+        "دراسة الترجمة والترجمة الفورية والتواصل بين الثقافات.",
+        "توسيع المعارف اللغوية والثقافية."
+        ]
+    },
+    "2012-2014": {
+        "degree": "دراسة البكالوريوس في العلوم الاقتصادية - ULB",
+        "details": [
+        "دراسة المبادئ الاقتصادية والمالية والمحاسبة وإدارة الأعمال.",
+        "تطوير مهارات التحليل والاستدلال الكمي.",
+        "دراسة أسس الاقتصاد الجزئي والاقتصاد الكلي."
+        ]
+    },
+    "2011-2012": {
+        "degree": "شهادة التعليم الثانوي في المحاسبة - Institut des Ursulines Sacré-Cœur",
+        "details": [
+        "اكتساب مهارات عملية في المحاسبة والإدارة المالية.",
+        "تعلّم مسك الدفاتر والسجلات المحاسبية وإعداد الإقرارات الضريبية.",
+        "الحصول على شهادة في إدارة الأعمال."
+        ]
+    }
+    },
+    "workExperience": {
+        "title": "الخبرات المهنية",
+        "list": [
+        {
+            "period": "2024-2025",
+            "role": "متدربة تطوير واجهات أمامية - Proximus Ada",
+            "responsibilities": [
+            "تطوير أداة عملية لمتابعة سير العمل وتقدّم المشاريع.",
+            "دمج الأداة في قاعدة الشيفرة الحالية.",
+            "تنفيذ الخصائص اللازمة لتلبية احتياجات المشروع."
+            ]
+        },
+        {
+            "period": "2024-2025",
+            "role": "مطوّرة ويب مبتدئة - BeCode",
+            "projects": [
+  {
+    "name": "THE-DON",
+    "github": "https://github.com/Zahra-Nfls/The-Don",
+    "demo": ""
+  },
+  {
+    "name": "Portfolio",
+    "github": "https://github.com/Zahra-Nfls/Portfolio",
+    "demo": "https://karma-nfls-portfolio.vercel.app"
+  },
+  {
+    "name": "Weather App",
+    "github": "https://github.com/zaraana/The-Weather-App",
+    "demo": "https://zaraana.github.io/The-Weather-App/"
+  }
+]
+        },
+        {
+            "period": "2022-2023",
+            "role": "موظفة إدارية - مدينة لا لوفيير",
+            "responsibilities": [
+            "معالجة استفسارات المواطنين المتعلقة بالخدمات البلدية واللوائح والإجراءات الإدارية."
+            ]
+        },
+        {
+            "period": "2018-2019",
+            "role": "مسؤولة صندوق - JD Sports",
+            "responsibilities": [
+            "تدريب موظفي الصندوق الجدد.",
+            "إدارة صناديق الدفع.",
+            "إجراء تصحيحات الصندوق."
+            ]
+        }
+        ]
+    }
+    }

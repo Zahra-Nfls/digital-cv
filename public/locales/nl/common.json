@@ -1,0 +1,261 @@
+    {
+    "buttons": {
+        "more": "Meer",
+        "details": "Details",
+        "close": "Sluiten",
+        "projects": "Projecten"
+    },
+    "aboutMe": {
+        "title": "Over mij",
+        "description": "Ik zet nieuwsgierigheid om in code. Gepassioneerd door talen, culturen en technologie creëer ik graag intuïtieve digitale ervaringen die creativiteit, structuur en voortdurend leren combineren."
+    },
+    "technicalSkills": {
+        "title": "Technische vaardigheden",
+        "frontEnd": {
+        "title": "Front-end",
+        "skills": [
+            {
+            "name": "HTML",
+            "url": "https://developer.mozilla.org/docs/Web/HTML"
+            },
+            {
+            "name": "CSS",
+            "url": "https://developer.mozilla.org/docs/Web/CSS"
+            },
+            {
+            "name": "Git/GitHub",
+            "url": "https://git-scm.com/doc"
+            },
+            {
+            "name": "Sass",
+            "url": "https://sass-lang.com/documentation/"
+            },
+            {
+            "name": "JavaScript",
+            "url": "https://developer.mozilla.org/docs/Web/JavaScript"
+            },
+            {
+            "name": "React.js",
+            "url": "https://react.dev/"
+            },
+            {
+            "name": "Tailwind CSS",
+            "url": "https://tailwindcss.com/docs"
+            },
+            {
+            "name": "Vite.js",
+            "url": "https://vitejs.dev/guide/"
+            },
+            {
+            "name": "VS Code",
+            "url": "https://code.visualstudio.com/docs"
+            },
+            {
+            "name": "Next.js",
+            "url": "https://nextjs.org/docs"
+            },
+            {
+            "name": "WordPress",
+            "url": "https://developer.wordpress.org/"
+            },
+            {
+            "name": "Azure",
+            "url": "https://learn.microsoft.com/azure/"
+            },
+            {
+            "name": "NextUI",
+            "url": "https://nextui.org/docs"
+            }
+        ]
+        },
+        "backEnd": {
+        "title": "Back-end",
+        "skills": [
+            {
+            "name": "PHP",
+            "url": "https://www.php.net/docs.php"
+            },
+            {
+            "name": "SQL",
+            "url": "https://www.w3schools.com/sql/"
+            },
+            {
+            "name": "MongoDB",
+            "url": "https://www.mongodb.com/docs/"
+            },
+            {
+            "name": "Node.js",
+            "url": "https://nodejs.org/en/docs/"
+            },
+            {
+            "name": "Docker",
+            "url": "https://docs.docker.com/"
+            }
+        ]
+        },
+        "currentlyLearning": {
+        "title": "Aan het leren",
+        "skills": [
+            {
+            "name": "Vue.js",
+            "url": "https://vuejs.org/guide/introduction.html"
+            },
+            {
+            "name": "TypeScript",
+            "url": "https://www.typescriptlang.org/docs/"
+            },
+            {
+            "name": "Python",
+            "url": "https://docs.python.org/3/"
+            },
+            {
+            "name": ".NET",
+            "url": "https://dotnet.microsoft.com/en-us/learn/dotnet/hello-world-tutorial/intro"
+            },
+            {
+            "name": "C#",
+            "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+            }
+        ]
+        }
+    },
+    "languages": {
+        "title": "Talen",
+        "proficient": {
+        "title": "Taalvaardigheid",
+        "list": [
+            "Arabisch: Moedertaal",
+            "Italiaans: Moedertaal",
+            "Frans: C2",
+            "Engels: C2",
+            "Spaans: B2",
+            "Nederlands: A1"
+        ]
+        },
+        "currentlyLearning": {
+        "title": "Leertalen",
+        "list": [
+            "Japans",
+            "Koreaans",
+            "Turks"
+        ]
+        }
+    },
+    "softSkills": {
+        "title": "Persoonlijke vaardigheden",
+        "list": [
+        "Creativiteit",
+        "Communicatie",
+        "Emotionele intelligentie",
+        "Aanpassingsvermogen",
+        "Probleemoplossend vermogen",
+        "Conflictoplossing",
+        "Leergierig"
+        ]
+    },
+    "hobbies": {
+        "title": "Hobby's",
+        "list": [
+        "Nieuwe talen leren",
+        "DIY-projecten",
+        "Reizen",
+        "Fotografie",
+        "Programmeren",
+        "Sport: volleybal, fitness"
+        ]
+    },
+    "professionalTrainings": {
+        "title": "Professionele opleidingen",
+        "2024-2025": {
+        "role": "Junior Web Developer",
+        "organization": "BeCode",
+        "description": "Ontwikkeling van technische vaardigheden via actief leren, zelfstandig onderzoek en praktijkgerichte projecten."
+        }
+    },
+    "education": {
+    "title": "Opleiding",
+    "2015-2017": {
+        "degree": "Tweede jaar van de bacheloropleiding Marketing - ISFCE",
+        "details": [
+        "Communicatie, marketingstrategieën en consumentengedrag bestudeerd.",
+        "Vaardigheden ontwikkeld in gegevensverwerking, marktonderzoek en analyse.",
+        "Meegewerkt aan bedrijfs- en marketingprojecten."
+        ]
+    },
+    "2014-2015": {
+        "degree": "Studie Arabisch–Engels Vertalen en Tolken - ISTI",
+        "details": [
+        "Schriftelijke en mondelinge taalvaardigheden versterkt.",
+        "Vertalen, tolken en interculturele communicatie bestudeerd.",
+        "Taalkundige en culturele kennis uitgebreid."
+        ]
+    },
+    "2012-2014": {
+        "degree": "Bachelorstudie Economische Wetenschappen - ULB",
+        "details": [
+        "Economische principes, financiën, boekhouding en bedrijfsbeheer bestudeerd.",
+        "Analytische en kwantitatieve redeneervaardigheden ontwikkeld.",
+        "De basisprincipes van micro-economie en macro-economie geleerd."
+        ]
+    },
+    "2011-2012": {
+        "degree": "CESS Boekhouden - Institut des Ursulines Sacré-Cœur",
+        "details": [
+        "Praktische vaardigheden ontwikkeld in boekhouding en financieel beheer.",
+        "Boekhouding, boekhoudkundige registraties en de voorbereiding van belastingaangiften geleerd.",
+        "Een attest bedrijfsbeheer behaald."
+        ]
+    }
+    },
+    "workExperience": {
+        "title": "Werkervaring",
+        "list": [
+        {
+            "period": "2024-2025",
+            "role": "Stagiair Front-end Developer - Proximus Ada",
+            "responsibilities": [
+            "Ontwikkeling van een functionele tool voor het opvolgen van de workflow en projectvoortgang.",
+            "Integratie van de tool in de bestaande codebase.",
+            "Implementatie van de vereiste functionaliteiten voor de projectbehoeften."
+            ]
+        },
+        {
+            "period": "2024-2025",
+            "role": "Junior Web Developer - BeCode",
+            "projects": [
+        {
+            "name": "THE-DON",
+            "github": "https://github.com/Zahra-Nfls/The-Don",
+            "demo": ""
+        },
+        {
+            "name": "Portfolio",
+            "github": "https://github.com/Zahra-Nfls/Portfolio",
+            "demo": "https://karma-nfls-portfolio.vercel.app"
+        },
+        {
+            "name": "Weather App",
+            "github": "https://github.com/zaraana/The-Weather-App",
+            "demo": "https://zaraana.github.io/The-Weather-App/"
+        }
+        ]
+        },
+        {
+            "period": "2022-2023",
+            "role": "Administratief medewerker - Stad La Louvière",
+            "responsibilities": [
+            "Behandeling van vragen van burgers over gemeentelijke diensten, regelgeving en administratieve procedures."
+            ]
+        },
+        {
+            "period": "2018-2019",
+            "role": "Kassaverantwoordelijke - JD Sports",
+            "responsibilities": [
+            "Opleiding van nieuwe kassamedewerkers.",
+            "Beheer van de kassa’s.",
+            "Uitvoering van kassacorrecties."
+            ]
+        }
+        ]
+    }
+    }

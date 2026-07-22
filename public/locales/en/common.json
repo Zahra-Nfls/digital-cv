@@ -1,0 +1,261 @@
+{
+  "buttons": {
+    "more": "More",
+    "details": "Details",
+    "close": "Close",
+    "projects": "Projects"
+  },
+  "aboutMe": {
+    "title": "About Me",
+    "description": "I turn curiosity into code. Passionate about languages, cultures, and technology, I enjoy creating intuitive digital experiences that combine creativity, organization, and continuous learning."
+  },
+  "technicalSkills": {
+    "title": "Technical Skills",
+    "frontEnd": {
+      "title": "Front-End",
+      "skills": [
+        {
+          "name": "HTML",
+          "url": "https://developer.mozilla.org/docs/Web/HTML"
+        },
+        {
+          "name": "CSS",
+          "url": "https://developer.mozilla.org/docs/Web/CSS"
+        },
+        {
+          "name": "Git/GitHub",
+          "url": "https://git-scm.com/doc"
+        },
+        {
+          "name": "Sass",
+          "url": "https://sass-lang.com/documentation/"
+        },
+        {
+          "name": "JavaScript",
+          "url": "https://developer.mozilla.org/docs/Web/JavaScript"
+        },
+        {
+          "name": "React.js",
+          "url": "https://react.dev/"
+        },
+        {
+          "name": "Tailwind CSS",
+          "url": "https://tailwindcss.com/docs"
+        },
+        {
+          "name": "Vite.js",
+          "url": "https://vitejs.dev/guide/"
+        },
+        {
+          "name": "VS Code",
+          "url": "https://code.visualstudio.com/docs"
+        },
+        {
+          "name": "Next.js",
+          "url": "https://nextjs.org/docs"
+        },
+        {
+          "name": "WordPress",
+          "url": "https://developer.wordpress.org/"
+        },
+        {
+          "name": "Azure",
+          "url": "https://learn.microsoft.com/azure/"
+        },
+        {
+          "name": "NextUI",
+          "url": "https://nextui.org/docs"
+        }
+      ]
+    },
+    "backEnd": {
+      "title": "Back-End",
+      "skills": [
+        {
+          "name": "PHP",
+          "url": "https://www.php.net/docs.php"
+        },
+        {
+          "name": "SQL",
+          "url": "https://www.w3schools.com/sql/"
+        },
+        {
+          "name": "MongoDB",
+          "url": "https://www.mongodb.com/docs/"
+        },
+        {
+          "name": "Node.js",
+          "url": "https://nodejs.org/en/docs/"
+        },
+        {
+          "name": "Docker",
+          "url": "https://docs.docker.com/"
+        }
+      ]
+    },
+    "currentlyLearning": {
+      "title": "Currently learning",
+      "skills": [
+        {
+          "name": "Vue.js",
+          "url": "https://vuejs.org/guide/introduction.html"
+        },
+        {
+          "name": "TypeScript",
+          "url": "https://www.typescriptlang.org/docs/"
+        },
+        {
+          "name": "Python",
+          "url": "https://docs.python.org/3/"
+        },
+        {
+          "name": ".NET",
+          "url": "https://dotnet.microsoft.com/en-us/learn/dotnet/hello-world-tutorial/intro"
+        },
+        {
+          "name": "C#",
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+        }
+      ]
+    }
+  },
+  "languages": {
+    "title": "Languages",
+    "proficient": {
+      "title": "Written and Spoken",
+      "list": [
+        "Arabic: Native",
+        "Italian: Native",
+        "French: C2",
+        "English: C2",
+        "Spanish: B2",
+        "Dutch: A1"
+      ]
+    },
+    "currentlyLearning": {
+      "title": "Currently learning",
+      "list": [
+        "Japanese",
+        "Korean",
+        "Turkish"
+      ]
+    }
+  },
+  "softSkills": {
+    "title": "Soft Skills",
+    "list": [
+      "Creativity",
+      "Communication",
+      "Emotional Intelligence",
+      "Adaptability",
+      "Problem-solving",
+      "Conflict Resolution",
+      "Quick learner"
+    ]
+  },
+  "hobbies": {
+    "title": "Hobbies",
+    "list": [
+      "Learn new languages",
+      "DIY Projects",
+      "Travel",
+      "Photography",
+      "Coding",
+      "Sports: Volleyball, Fitness"
+    ]
+  },
+  "professionalTrainings": {
+    "title": "Professional Trainings",
+    "2024-2025": {
+      "role": "Junior Web Developer",
+      "organization": "BeCode",
+      "description": "Developed technical skills through active learning, independent research, and practical projects."
+    }
+  },
+"education": {
+  "title": "Education",
+  "2015-2017": {
+    "degree": "Second Year of a Bachelor's Degree in Marketing - ISFCE",
+    "details": [
+      "Studied communication, marketing strategies, and consumer behaviour.",
+      "Developed skills in data processing, market research, and analysis.",
+      "Worked on business and marketing projects."
+    ]
+  },
+  "2012-2014": {
+    "degree": "Arabic–English Translation and Interpreting Studies - ISTI",
+    "details": [
+      "Strengthened written and spoken language skills.",
+      "Studied translation, interpreting, and intercultural communication.",
+      "Expanded linguistic and cultural knowledge."
+    ]
+  },
+  "2014-2015": {
+    "degree": "Bachelor's Studies in Economic Sciences - ULB",
+    "details": [
+      "Studied economic principles, finance, accounting, and business management.",
+      "Developed analytical and quantitative reasoning skills.",
+      "Learned the foundations of microeconomics and macroeconomics."
+    ]
+  },
+  "2011-2012": {
+    "degree": "CESS in Accounting - Institut des Ursulines Sacré-Cœur",
+    "details": [
+      "Developed practical skills in accounting and financial management.",
+      "Learned bookkeeping, accounting records, and tax return preparation.",
+      "Obtained a business management certificate."
+    ]
+  }
+},
+  "workExperience": {
+    "title": "Work Experience",
+    "list": [
+      {
+        "period": "2024-2025",
+        "role": "Front-End Developer Intern - Proximus Ada",
+        "responsibilities": [
+          "Developed a functional tool to track project workflow and progress.",
+          "Integrated the tool seamlessly into the existing codebase.",
+          "Implemented the features required to support the project’s needs."
+        ]
+      },
+      {
+        "period": "2024-2025",
+        "role": "Junior Web Developer - BeCode",
+       "projects": [
+  {
+    "name": "THE-DON",
+    "github": "https://github.com/Zahra-Nfls/The-Don",
+    "demo": ""
+  },
+  {
+    "name": "Portfolio",
+    "github": "https://github.com/Zahra-Nfls/Portfolio",
+    "demo": "https://karma-nfls-portfolio.vercel.app"
+  },
+  {
+    "name": "Weather App",
+    "github": "https://github.com/zaraana/The-Weather-App",
+    "demo": "https://zaraana.github.io/The-Weather-App/"
+  }
+]
+      },
+      {
+        "period": "2022-2023",
+        "role": "Administrative Employee - City of La Louvière",
+        "responsibilities": [
+          "Handled citizen inquiries related to municipal services, regulations, and administrative procedures."
+        ]
+      },
+      {
+        "period": "2018-2019",
+        "role": "Till Supervisor - JD Sports",
+        "responsibilities": [
+          "Trained new cashiers.",
+          "Managed cash registers.",
+          "Performed till corrections."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+    {
+    "buttons": {
+        "more": "Altro",
+        "details": "Dettagli",
+        "close": "Chiudi",
+        "projects": "Progetti"
+    },
+    "aboutMe": {
+        "title": "Chi sono",
+        "description": "Trasformo la curiosità in codice. Appassionata di lingue, culture e tecnologia, amo creare esperienze digitali intuitive che uniscono creatività, organizzazione e apprendimento continuo."
+    },
+    "technicalSkills": {
+        "title": "Competenze tecniche",
+        "frontEnd": {
+        "title": "Front-End",
+        "skills": [
+            {
+            "name": "HTML",
+            "url": "https://developer.mozilla.org/docs/Web/HTML"
+            },
+            {
+            "name": "CSS",
+            "url": "https://developer.mozilla.org/docs/Web/CSS"
+            },
+            {
+            "name": "Git/GitHub",
+            "url": "https://git-scm.com/doc"
+            },
+            {
+            "name": "Sass",
+            "url": "https://sass-lang.com/documentation/"
+            },
+            {
+            "name": "JavaScript",
+            "url": "https://developer.mozilla.org/docs/Web/JavaScript"
+            },
+            {
+            "name": "React.js",
+            "url": "https://react.dev/"
+            },
+            {
+            "name": "Tailwind CSS",
+            "url": "https://tailwindcss.com/docs"
+            },
+            {
+            "name": "Vite.js",
+            "url": "https://vitejs.dev/guide/"
+            },
+            {
+            "name": "VS Code",
+            "url": "https://code.visualstudio.com/docs"
+            },
+            {
+            "name": "Next.js",
+            "url": "https://nextjs.org/docs"
+            },
+            {
+            "name": "WordPress",
+            "url": "https://developer.wordpress.org/"
+            },
+            {
+            "name": "Azure",
+            "url": "https://learn.microsoft.com/azure/"
+            },
+            {
+            "name": "NextUI",
+            "url": "https://nextui.org/docs"
+            }
+        ]
+        },
+        "backEnd": {
+        "title": "Back-End",
+        "skills": [
+            {
+            "name": "PHP",
+            "url": "https://www.php.net/docs.php"
+            },
+            {
+            "name": "SQL",
+            "url": "https://www.w3schools.com/sql/"
+            },
+            {
+            "name": "MongoDB",
+            "url": "https://www.mongodb.com/docs/"
+            },
+            {
+            "name": "Node.js",
+            "url": "https://nodejs.org/en/docs/"
+            },
+            {
+            "name": "Docker",
+            "url": "https://docs.docker.com/"
+            }
+        ]
+        },
+        "currentlyLearning": {
+        "title": "In fase di apprendimento",
+        "skills": [
+            {
+            "name": "Vue.js",
+            "url": "https://vuejs.org/guide/introduction.html"
+            },
+            {
+            "name": "TypeScript",
+            "url": "https://www.typescriptlang.org/docs/"
+            },
+            {
+            "name": "Python",
+            "url": "https://docs.python.org/3/"
+            },
+            {
+            "name": ".NET",
+            "url": "https://dotnet.microsoft.com/en-us/learn/dotnet/hello-world-tutorial/intro"
+            },
+            {
+            "name": "C#",
+            "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+            }
+        ]
+        }
+    },
+    "languages": {
+        "title": "Lingue",
+        "proficient": {
+        "title": "Scritte e parlate",
+        "list": [
+            "Arabo: Lingua madre",
+            "Italiano: Lingua madre",
+            "Francese: C2",
+            "Inglese: C2",
+            "Spagnolo: B2",
+            "Olandese: A1"
+        ]
+        },
+        "currentlyLearning": {
+        "title": "In fase di apprendimento",
+        "list": [
+            "Giapponese",
+            "Coreano",
+            "Turco"
+        ]
+        }
+    },
+    "softSkills": {
+        "title": "Competenze trasversali",
+        "list": [
+        "Creatività",
+        "Comunicazione",
+        "Intelligenza emotiva",
+        "Adattabilità",
+        "Problem solving",
+        "Gestione dei conflitti",
+        "Apprendimento rapido"
+        ]
+    },
+    "hobbies": {
+        "title": "Hobby",
+        "list": [
+        "Imparare nuove lingue",
+        "Progetti fai da te",
+        "Viaggi",
+        "Fotografia",
+        "Programmazione",
+        "Sport: pallavolo, fitness"
+        ]
+    },
+    "professionalTrainings": {
+        "title": "Formazione professionale",
+        "2024-2025": {
+        "role": "Junior Web Developer",
+        "organization": "BeCode",
+        "description": "Sviluppo di competenze tecniche attraverso apprendimento attivo, ricerca autonoma e progetti pratici."
+        }
+    },
+    "education": {
+    "title": "Formazione",
+    "2015-2017": {
+        "degree": "Secondo anno di laurea triennale in marketing - ISFCE",
+        "details": [
+        "Studio della comunicazione, delle strategie di marketing e del comportamento dei consumatori.",
+        "Sviluppo di competenze nell’elaborazione dei dati, nelle ricerche di mercato e nell’analisi.",
+        "Realizzazione di progetti aziendali e di marketing."
+        ]
+    },
+    "2014-2015": {
+        "degree": "Studi di traduzione e interpretariato arabo–inglese - ISTI",
+        "details": [
+        "Potenziamento delle competenze linguistiche scritte e orali.",
+        "Studio della traduzione, dell’interpretariato e della comunicazione interculturale.",
+        "Approfondimento delle conoscenze linguistiche e culturali."
+        ]
+    },
+    "2012-2014": {
+        "degree": "Studi universitari in scienze economiche - ULB",
+        "details": [
+        "Studio dei principi economici, della finanza, della contabilità e della gestione aziendale.",
+        "Sviluppo di capacità analitiche e di ragionamento quantitativo.",
+        "Apprendimento dei fondamenti di microeconomia e macroeconomia."
+        ]
+    },
+    "2011-2012": {
+        "degree": "CESS in contabilità - Institut des Ursulines Sacré-Cœur",
+        "details": [
+        "Acquisizione di competenze pratiche in contabilità e gestione finanziaria.",
+        "Studio della tenuta contabile, delle registrazioni contabili e della preparazione delle dichiarazioni fiscali.",
+        "Conseguimento del certificato di gestione aziendale."
+        ]
+    }
+    },
+    "workExperience": {
+        "title": "Esperienze professionali",
+        "list": [
+        {
+            "period": "2024-2025",
+            "role": "Tirocinante Front-End Developer - Proximus Ada",
+            "responsibilities": [
+            "Sviluppo di uno strumento funzionale per il monitoraggio del flusso di lavoro e dell’avanzamento dei progetti.",
+            "Integrazione dello strumento nella codebase esistente.",
+            "Implementazione delle funzionalità necessarie alle esigenze del progetto."
+            ]
+        },
+        {
+            "period": "2024-2025",
+            "role": "Junior Web Developer - BeCode",
+         "projects": [
+  {
+    "name": "THE-DON",
+    "github": "https://github.com/Zahra-Nfls/The-Don",
+    "demo": ""
+  },
+  {
+    "name": "Portfolio",
+    "github": "https://github.com/Zahra-Nfls/Portfolio",
+    "demo": "https://karma-nfls-portfolio.vercel.app"
+  },
+  {
+    "name": "Weather App",
+    "github": "https://github.com/zaraana/The-Weather-App",
+    "demo": "https://zaraana.github.io/The-Weather-App/"
+  }
+]
+        },
+        {
+            "period": "2022-2023",
+            "role": "Impiegata amministrativa - Città di La Louvière",
+            "responsibilities": [
+            "Gestione delle richieste dei cittadini relative ai servizi comunali, alla normativa e alle procedure amministrative."
+            ]
+        },
+        {
+            "period": "2018-2019",
+            "role": "Responsabile di cassa - JD Sports",
+            "responsibilities": [
+            "Formazione dei nuovi cassieri.",
+            "Gestione delle casse.",
+            "Esecuzione delle correzioni di cassa."
+            ]
+        }
+        ]
+    }
+    }
