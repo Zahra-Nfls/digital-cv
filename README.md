@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 𝐃𝐢𝐠𝐢𝐭𝐚𝐥 𝐌𝐮𝐥𝐭𝐢𝐥𝐢𝐧𝐠𝐮𝐚𝐥 𝐂𝐕  
+𝐀𝐧 𝐢𝐧𝐭𝐞𝐫𝐚𝐜𝐭𝐢𝐯𝐞 𝐚𝐧𝐝 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐯𝐞 𝐦𝐮𝐥𝐭𝐢𝐥𝐢𝐧𝐠𝐮𝐚𝐥 𝐂𝐕 
 
-## Getting Started
 
-First, run the development server:
+𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐢𝐧𝐭𝐞𝐧𝐝𝐞𝐝 𝐭𝐨 𝐛𝐞 𝐚 𝐬𝐭𝐚𝐧𝐝𝐚𝐥𝐨𝐧𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧. 𝐈𝐭 𝐰𝐚𝐬 𝐜𝐫𝐞𝐚𝐭𝐞𝐝 𝐚𝐬 𝐚𝐧 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐨𝐧 𝐨𝐟 𝐦𝐲 𝐩𝐞𝐫𝐬𝐨𝐧𝐚𝐥 𝐩𝐨𝐫𝐭𝐟𝐨𝐥𝐢𝐨, 𝐚𝐥𝐥𝐨𝐰𝐢𝐧𝐠 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬 𝐚𝐧𝐝 𝐫𝐞𝐜𝐫𝐮𝐢𝐭𝐞𝐫𝐬 𝐭𝐨 𝐞𝐱𝐩𝐥𝐨𝐫𝐞 𝐦𝐲 𝐩𝐫𝐨𝐟𝐢𝐥𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐥𝐚𝐧𝐠𝐮𝐚𝐠𝐞 𝐭𝐡𝐞𝐲 𝐟𝐞𝐞𝐥 𝐦𝐨𝐬𝐭 𝐜𝐨𝐦𝐟𝐨𝐫𝐭𝐚𝐛𝐥𝐞 𝐰𝐢𝐭𝐡 𝐰𝐡𝐢𝐥𝐞 𝐩𝐫𝐨𝐯𝐢𝐝𝐢𝐧𝐠 𝐚 𝐦𝐨𝐫𝐞 𝐢𝐧𝐭𝐞𝐫𝐚𝐜𝐭𝐢𝐯𝐞 𝐚𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞 𝐭𝐨 𝐚 𝐭𝐫𝐚𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐏𝐃𝐅 𝐫é𝐬𝐮𝐦é. 
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 
+- 🌍 𝐀𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞 𝐢𝐧 𝐬𝐢𝐱 𝐥𝐚𝐧𝐠𝐮𝐚𝐠𝐞𝐬
+- 📱 𝐑𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐯𝐞 𝐝𝐞𝐬𝐢𝐠𝐧
+- 💼 𝐈𝐧𝐭𝐞𝐫𝐚𝐜𝐭𝐢𝐯𝐞 𝐰𝐨𝐫𝐤 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐚𝐧𝐝 𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧 𝐬𝐞𝐜𝐭𝐢𝐨𝐧𝐬
+- 🔗 𝐃𝐢𝐫𝐞𝐜𝐭 𝐥𝐢𝐧𝐤𝐬 𝐭𝐨 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐚𝐧𝐝 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬
+- ⚡ 𝐁𝐮𝐢𝐥𝐭 𝐰𝐢𝐭𝐡 𝐍𝐞𝐱𝐭.𝐣𝐬 𝐀𝐩𝐩 𝐑𝐨𝐮𝐭𝐞𝐫, 𝐓𝐲𝐩𝐞𝐒𝐜𝐫𝐢𝐩𝐭 𝐚𝐧𝐝 𝐓𝐚𝐢𝐥𝐰𝐢𝐧𝐝 𝐂𝐒𝐒
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐈𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧  
+𝐀𝐭 𝐭𝐡𝐞 𝐦𝐨𝐦𝐞𝐧𝐭, 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐜𝐨𝐧𝐭𝐞𝐧𝐭 𝐢𝐬 𝐦𝐚𝐧𝐚𝐠𝐞𝐝 𝐦𝐚𝐧𝐮𝐚𝐥𝐥𝐲 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐉𝐒𝐎𝐍 𝐟𝐢𝐥𝐞𝐬 𝐭𝐨 𝐤𝐞𝐞𝐩 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐥𝐢𝐠𝐡𝐭𝐰𝐞𝐢𝐠𝐡𝐭 𝐚𝐧𝐝 𝐞𝐚𝐬𝐲 𝐭𝐨 𝐦𝐚𝐢𝐧𝐭𝐚𝐢𝐧. 
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+## 𝐑𝐨𝐚𝐝𝐦𝐚𝐩  𝐅𝐮𝐭𝐮𝐫𝐞 𝐢𝐦𝐩𝐫𝐨𝐯𝐞𝐦𝐞𝐧𝐭𝐬 𝐢𝐧𝐜𝐥𝐮𝐝𝐞:  
+- 🗄️ 𝐌𝐢𝐠𝐫𝐚𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐨𝐧𝐭𝐞𝐧𝐭 𝐭𝐨 𝐚 𝐝𝐚𝐭𝐚𝐛𝐚𝐬𝐞 𝐨𝐫 𝐂𝐌𝐒 𝐟𝐨𝐫 𝐞𝐚𝐬𝐢𝐞𝐫 𝐮𝐩𝐝𝐚𝐭𝐞𝐬.
+- ⚙️ 𝐂𝐫𝐞𝐚𝐭𝐢𝐧𝐠 𝐚𝐧 𝐚𝐝𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐚𝐭𝐢𝐨𝐧 𝐢𝐧𝐭𝐞𝐫𝐟𝐚𝐜𝐞 𝐭𝐨 𝐦𝐚𝐧𝐚𝐠𝐞 𝐭𝐡𝐞 𝐂𝐕 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐞𝐝𝐢𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐨𝐝𝐞.
+- 🌍 𝐂𝐨𝐧𝐭𝐢𝐧𝐮𝐢𝐧𝐠 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐭𝐡 𝐦𝐲 𝐩𝐞𝐫𝐬𝐨𝐧𝐚𝐥 𝐩𝐨𝐫𝐭𝐟𝐨𝐥𝐢𝐨.
+- ♿ 𝐅𝐮𝐫𝐭𝐡𝐞𝐫 𝐚𝐜𝐜𝐞𝐬𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐚𝐧𝐝 𝐩𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 𝐢𝐦𝐩𝐫𝐨𝐯𝐞𝐦𝐞𝐧𝐭𝐬.
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+##  𝐔𝐬𝐞𝐝 𝐓𝐞𝐜𝐡𝐬 
+<div align="center">
+<img width="50" src="https://github.com/marwin1991/profile-technology-icons/assets/136815194/5f8c622c-c217-4649-b0a9-7e0ee24bd704" alt="Next.js" title="Next.js"/>
+<img width="50" src="https://user-images.githubusercontent.com/25181517/183890598-19a0ac2d-e88a-4005-a8df-1ee36782fde1.png" alt="TypeScript" title="TypeScript"/>
+<img width="50" src="https://user-images.githubusercontent.com/25181517/202896760-337261ed-ee92-4979-84c4-d4b829c7355d.png" alt="Tailwind CSS" title="Tailwind CSS"/>
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+[![My Skills](https://skillicons.dev/icons?i=vercel)](https://skillicons.dev)
+</div>
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## 𝐋𝐢𝐯𝐞 𝐃𝐞𝐦𝐨  
+
+
+## 𝐏𝐨𝐫𝐭𝐟𝐨𝐥𝐢𝐨
